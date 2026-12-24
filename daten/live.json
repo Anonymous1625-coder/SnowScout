@@ -1,0 +1,734 @@
+{
+"preise": {
+"adelboden": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 80.0,
+"Jugendliche": 56.0,
+"Kinder": 32.0
+},
+"2026-12-25": {
+"Erwachsene": 78.0,
+"Jugendliche": 55.0,
+"Kinder": 31.0
+},
+"2026-12-26": {
+"Erwachsene": 82.0,
+"Jugendliche": 57.0,
+"Kinder": 33.0
+},
+"2026-12-27": {
+"Erwachsene": 78.0,
+"Jugendliche": 55.0,
+"Kinder": 31.0
+},
+"2026-12-28": {
+"Erwachsene": 81.0,
+"Jugendliche": 57.0,
+"Kinder": 32.0
+},
+"2026-12-29": {
+"Erwachsene": 79.0,
+"Jugendliche": 55.0,
+"Kinder": 32.0
+},
+"2026-12-30": {
+"Erwachsene": 78.0,
+"Jugendliche": 55.0,
+"Kinder": 31.0
+},
+"2026-12-31": {
+"Erwachsene": 78.0,
+"Jugendliche": 55.0,
+"Kinder": 31.0
+}
+}
+},
+"aletsch": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 80,
+"Jugendliche": 68,
+"Kinder": 40
+},
+"2026-12-25": {
+"Erwachsene": 78,
+"Jugendliche": 66,
+"Kinder": 39
+},
+"2026-12-26": {
+"Erwachsene": 80,
+"Jugendliche": 68,
+"Kinder": 40
+},
+"2026-12-27": {
+"Erwachsene": 80,
+"Jugendliche": 68,
+"Kinder": 40
+},
+"2026-12-28": {
+"Erwachsene": 81,
+"Jugendliche": 69,
+"Kinder": 41
+},
+"2026-12-29": {
+"Erwachsene": 81,
+"Jugendliche": 69,
+"Kinder": 41
+},
+"2026-12-30": {
+"Erwachsene": 79,
+"Jugendliche": 67,
+"Kinder": 40
+},
+"2026-12-31": {
+"Erwachsene": 78,
+"Jugendliche": 66,
+"Kinder": 39
+}
+}
+},
+"arosa": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 89
+},
+"2026-12-25": {
+"Erwachsene": 71
+},
+"2026-12-26": {
+"Erwachsene": 77
+},
+"2026-12-27": {
+"Erwachsene": 73
+},
+"2026-12-28": {
+"Erwachsene": 73
+},
+"2026-12-29": {
+"Erwachsene": 73
+},
+"2026-12-30": {
+"Erwachsene": 69
+},
+"2026-12-31": {
+"Erwachsene": 69
+}
+}
+},
+"zermatt": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 113,
+"Jugendliche": 97,
+"Kinder": 57
+},
+"2026-12-25": {
+"Erwachsene": 113,
+"Jugendliche": 97,
+"Kinder": 57
+},
+"2026-12-26": {
+"Erwachsene": 109,
+"Jugendliche": 93,
+"Kinder": 55
+},
+"2026-12-27": {
+"Erwachsene": 109,
+"Jugendliche": 93,
+"Kinder": 55
+},
+"2026-12-28": {
+"Erwachsene": 110,
+"Jugendliche": 94,
+"Kinder": 56
+},
+"2026-12-29": {
+"Erwachsene": 110,
+"Jugendliche": 94,
+"Kinder": 56
+},
+"2026-12-30": {
+"Erwachsene": 109,
+"Jugendliche": 93,
+"Kinder": 55
+},
+"2026-12-31": {
+"Erwachsene": 109,
+"Jugendliche": 93,
+"Kinder": 55
+}
+}
+},
+"scuol": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 68.0
+},
+"2026-12-25": {
+"Erwachsene": 68.0
+},
+"2026-12-26": {
+"Erwachsene": 68.0
+},
+"2026-12-27": {
+"Erwachsene": 68.0
+},
+"2026-12-28": {
+"Erwachsene": 67.5
+},
+"2026-12-29": {
+"Erwachsene": 67.0
+},
+"2026-12-30": {
+"Erwachsene": 67.0
+},
+"2026-12-31": {
+"Erwachsene": 67.0
+}
+}
+},
+"savognin": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-24": {
+"Erwachsene": 68.5,
+"Jugendliche": 61.5,
+"Kinder": 37.5
+},
+"2026-12-25": {
+"Erwachsene": 66.5,
+"Jugendliche": 60.0,
+"Kinder": 36.5
+},
+"2026-12-26": {
+"Erwachsene": 71.0,
+"Jugendliche": 64.0,
+"Kinder": 39.0
+},
+"2026-12-27": {
+"Erwachsene": 70.5,
+"Jugendliche": 63.5,
+"Kinder": 39.0
+},
+"2026-12-28": {
+"Erwachsene": 72.0,
+"Jugendliche": 65.0,
+"Kinder": 39.5
+},
+"2026-12-29": {
+"Erwachsene": 71.0,
+"Jugendliche": 64.0,
+"Kinder": 39.0
+},
+"2026-12-30": {
+"Erwachsene": 69.0,
+"Jugendliche": 62.0,
+"Kinder": 38.0
+},
+"2026-12-31": {
+"Erwachsene": 68.5,
+"Jugendliche": 61.5,
+"Kinder": 37.5
+}
+}
+},
+"engadin": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-25": {
+"Erwachsene": 106.0
+},
+"2026-12-26": {
+"Erwachsene": 111.0
+},
+"2026-12-27": {
+"Erwachsene": 114.5
+},
+"2026-12-28": {
+"Erwachsene": 119.0
+},
+"2026-12-29": {
+"Erwachsene": 121.5
+},
+"2026-12-30": {
+"Erwachsene": 121.0
+},
+"2026-12-31": {
+"Erwachsene": 119.5
+}
+}
+},
+"laax": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-25": {
+"Erwachsene": 92.0,
+"Jugendliche": 61.5,
+"Kinder": 32.0
+},
+"2026-12-26": {
+"Erwachsene": 109.0,
+"Jugendliche": 73.0,
+"Kinder": 38.0
+},
+"2026-12-27": {
+"Erwachsene": 102.5,
+"Jugendliche": 68.5,
+"Kinder": 36.0
+},
+"2026-12-28": {
+"Erwachsene": 108.5,
+"Jugendliche": 72.5,
+"Kinder": 38.0
+},
+"2026-12-29": {
+"Erwachsene": 108.5,
+"Jugendliche": 72.5,
+"Kinder": 38.0
+},
+"2026-12-30": {
+"Erwachsene": 108.5,
+"Jugendliche": 72.5,
+"Kinder": 38.0
+},
+"2026-12-31": {
+"Erwachsene": 108.5,
+"Jugendliche": 72.5,
+"Kinder": 38.0
+}
+}
+},
+"titlis": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-25": {
+"Erwachsene": 75.0
+},
+"2026-12-26": {
+"Erwachsene": 81.0
+},
+"2026-12-27": {
+"Erwachsene": 76.0
+},
+"2026-12-28": {
+"Erwachsene": 80.5
+},
+"2026-12-29": {
+"Erwachsene": 79.5
+},
+"2026-12-30": {
+"Erwachsene": 77.5
+},
+"2026-12-31": {
+"Erwachsene": 76.0
+}
+}
+},
+"toggenburg": {
+"am": "2026-12-24",
+"tage": {
+"2026-12-25": {
+"Erwachsene": 62.5,
+"Jugendliche": 53.0,
+"Kinder": 31.5
+},
+"2026-12-26": {
+"Erwachsene": 64.0,
+"Jugendliche": 54.5,
+"Kinder": 32.0
+},
+"2026-12-27": {
+"Erwachsene": 63.5,
+"Jugendliche": 54.0,
+"Kinder": 32.0
+},
+"2026-12-28": {
+"Erwachsene": 67.0,
+"Jugendliche": 57.0,
+"Kinder": 33.5
+},
+"2026-12-29": {
+"Erwachsene": 67.0,
+"Jugendliche": 57.0,
+"Kinder": 33.5
+},
+"2026-12-30": {
+"Erwachsene": 65.0,
+"Jugendliche": 55.5,
+"Kinder": 32.5
+},
+"2026-12-31": {
+"Erwachsene": 64.5,
+"Jugendliche": 55.0,
+"Kinder": 32.5
+}
+}
+}
+},
+"pisten": {
+"am": "2026-12-24T16:56+01:00",
+"betrieb": false,
+"gebiete": {
+"adelboden": {
+"km": [
+157.4,
+214.5
+],
+"anlagen": [
+64,
+75
+]
+},
+"aletsch": {
+"km": [
+33.7,
+103.6
+],
+"anlagen": [
+28,
+35
+]
+},
+"andermatt": {
+"km": [
+55.7,
+156.1
+],
+"anlagen": [
+20,
+33
+]
+},
+"anzere": {
+"km": [
+31.4,
+56.5
+],
+"anlagen": [
+8,
+12
+]
+},
+"arosa": {
+"km": [
+115.1,
+224.9
+],
+"anlagen": [
+38,
+43
+]
+},
+"champery": {
+"km": [
+41.0,
+688.9
+],
+"anlagen": [
+9,
+213
+]
+},
+"charmey": {
+"km": [
+3.1,
+30.0
+],
+"anlagen": [
+5,
+7
+]
+},
+"crans": {
+"km": [
+83.9,
+141.1
+],
+"anlagen": [
+21,
+24
+]
+},
+"davos": {
+"km": [
+29.6,
+102.0
+],
+"anlagen": [
+7,
+18
+]
+},
+"elm": {
+"km": [
+35.4,
+40.4
+],
+"anlagen": [
+6,
+6
+]
+},
+"engadin": {
+"km": [
+194.4,
+330.3
+],
+"anlagen": [
+48,
+59
+]
+},
+"titlis": {
+"km": [
+32.7,
+62.5
+],
+"anlagen": [
+16,
+30
+]
+},
+"flums": {
+"km": [
+59.9,
+65.0
+],
+"anlagen": [
+16,
+17
+]
+},
+"glacier": {
+"km": [
+11.9,
+31.1
+],
+"anlagen": [
+5,
+13
+]
+},
+"gstaad": {
+"km": [
+118.3,
+204.0
+],
+"anlagen": [
+30,
+44
+]
+},
+"ybrig": {
+"km": null,
+"anlagen": null
+},
+"jungfrau": {
+"km": [
+82.0,
+200.4
+],
+"anlagen": [
+52,
+62
+]
+},
+"klewenalp": {
+"km": [
+13.9,
+21.7
+],
+"anlagen": [
+8,
+15
+]
+},
+"laax": {
+"km": [
+44.9,
+216.0
+],
+"anlagen": [
+0,
+26
+]
+},
+"paccots": {
+"km": [
+0.0,
+15.3
+],
+"anlagen": [
+0,
+10
+]
+},
+"leukerbad": {
+"km": [
+21.5,
+53.2
+],
+"anlagen": [
+1,
+16
+]
+},
+"leysin": {
+"km": [
+54.9,
+98.9
+],
+"anlagen": [
+17,
+28
+]
+},
+"hasliberg": {
+"km": [
+37.1,
+60.0
+],
+"anlagen": [
+15,
+16
+]
+},
+"frutt": {
+"km": [
+32.3,
+39.6
+],
+"anlagen": [
+15,
+16
+]
+},
+"moleson": {
+"km": [
+0.1,
+30.0
+],
+"anlagen": [
+3,
+8
+]
+},
+"obersaxen": {
+"km": [
+57.0,
+116.5
+],
+"anlagen": [
+13,
+17
+]
+},
+"pizol": {
+"km": [
+36.1,
+51.7
+],
+"anlagen": [
+12,
+12
+]
+},
+"saasfee": {
+"km": [
+5.0,
+101.0
+],
+"anlagen": [
+3,
+23
+]
+},
+"savognin": {
+"km": [
+51.5,
+73.5
+],
+"anlagen": [
+8,
+12
+]
+},
+"scuol": {
+"km": [
+27.0,
+70.0
+],
+"anlagen": [
+8,
+12
+]
+},
+"soerenberg": {
+"km": [
+14.6,
+42.0
+],
+"anlagen": [
+6,
+12
+]
+},
+"stoos": {
+"km": [
+23.2,
+35.0
+],
+"anlagen": [
+7,
+8
+]
+},
+"toggenburg": {
+"km": [
+14.3,
+40.7
+],
+"anlagen": [
+10,
+14
+]
+},
+"verbier": {
+"km": [
+271.6,
+297.9
+],
+"anlagen": [
+66,
+70
+]
+},
+"villars": {
+"km": [
+49.1,
+107.8
+],
+"anlagen": [
+28,
+31
+]
+},
+"zermatt": {
+"km": [
+11.7,
+361.0
+],
+"anlagen": [
+2,
+33
+]
+}
+}
+}
+}
