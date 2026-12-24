@@ -1,0 +1,71 @@
+name: Daten holen und App bereitstellen
+
+on:
+  schedule:
+    # Um 12:43 Uhr zur Sicherheit, falls GitHub den Lauf am Morgen verspätet startet
+    - cron: "43 6,10,12,17 * * *"
+      timezone: "Europe/Zurich"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app
+  cancel-in-progress: false
+
+jobs:
+  daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      ergebnis: ${{ steps.holen.outcome }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Wetter, Schnee, Lawinen, Preise und Pisten holen
+        id: holen
+        # Fällt eine Quelle ganz aus, bleibt der letzte Stand in der App
+        continue-on-error: true
+        run: python3 daten/update.py
+      - name: Neuen Stand speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/data.json daten/live.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Daten aktualisiert"
+          git pull --rebase
+          git push
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app
+
+  bereitstellen:
+    needs: daten
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5
+
+  # Schlägt fehl, wenn keine neuen Daten kamen. GitHub meldet das per E-Mail.
+  melden:
+    needs: [daten, bereitstellen]
+    if: needs.daten.outputs.ergebnis == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Die Daten konnten nicht geholt werden. Die App zeigt den letzten Stand."
+          exit 1
