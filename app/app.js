@@ -1,11 +1,12 @@
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const leer=()=>({fav:[],alter:null,rabatt:{},ort:null});let S=leer(),D,T=[],tag;
+const leer=()=>({fav:[],alter:null,rabatt:{},ort:null});let S=leer(),D,T=[],Z=[],HEUTE,tag;
+const VERSION='1.2',STAND='25. Dezember 2026';
 const norm=o=>({fav:Array.isArray(o?.fav)?o.fav.filter(x=>typeof x==='string'):[],alter:Number.isInteger(o?.alter)&&o.alter>=0&&o.alter<=110?o.alter:null,rabatt:Object.fromEntries(Object.entries(o?.rabatt&&typeof o.rabatt==='object'?o.rabatt:{}).filter(([,v])=>typeof v==='number'&&v>0&&v<=100)),ort:typeof o?.ort?.n==='string'&&o.ort.m&&typeof o.ort.m==='object'?{n:o.ort.n,m:Object.fromEntries(Object.entries(o.ort.m).filter(([,v])=>typeof v==='number'&&v>0))}:null});
 try{const o=JSON.parse(localStorage.getItem('ski2'));if(o)S=norm(o)}catch{}
 const save=()=>{$('wegok').textContent='';try{localStorage.setItem('ski2',JSON.stringify(S))}catch{}};
 const cl=x=>Math.max(0,Math.min(1,x)),pad=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-const dat=(t,o)=>{const[y,m,d]=t.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('de-CH',o)},lang=t=>dat(t,{weekday:'long',day:'numeric',month:'long'});
+const dat=(t,o)=>{const[y,m,d]=t.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString('de-CH',o)},lang=t=>t===HEUTE?'Heute, '+dat(t,{day:'numeric',month:'long'}):dat(t,{weekday:'long',day:'numeric',month:'long'}),amTag=t=>t===HEUTE?'heute':'am '+dat(t,{weekday:'long'});
 function ticket(p,r=0){const a=S.alter,x=a==null?p.find(q=>q[2]==='Erwachsene'):p.filter(q=>a>=q[0]).pop();return{voll:x[1],r,chf:Math.round(x[1]*(1-r/100)*20)/20,g:x[2]}}
 // Zählbare Pistenkilometer. Tagsüber gilt die Meldung. Abends melden viele Gebiete fast nichts mehr offen, dann gilt mindestens das halbe Pistennetz.
 // 40 Anlagen entsprechen 150 km. Ohne jede Meldung rechnet die App vorsichtig mit 25 km.
@@ -31,17 +32,18 @@ if(bo>=10)v.push([12*(cl((90-a.w.boe)/50)-cl((90-b.w.boe)/50)),'weniger Wind']);
 if(pr>=3)v.push([pp,`${pr} Franken günstiger`]);
 if(fa>=10)v.push([b.ab-a.ab,`${dauer(fa)} kürzere Fahrt`]);
 const g=v.filter(x=>x[0]>.3).sort((x,y)=>y[0]-x[0]).slice(0,2).map(x=>x[1]);
-return g.length?`${a.score-b.score<1.5?'Knapp vor':'Besser als'} ${nk(b)}${a.t===b.t?'':' am '+dat(b.t,{weekday:'long'})}: ${g.join(' und ')}.`:''}
+return g.length?`${a.score-b.score<1.5?'Knapp vor':'Besser als'} ${nk(b)}${a.t===b.t?'':' '+amTag(b.t)}: ${g.join(' und ')}.`:''}
 const rang=t=>D.gebiete.filter(g=>S.fav.includes(g.id)&&g.tage[t]).map(g=>calc(g,t)).sort((a,b)=>b.score-a.score);
 // Startseite: bestes Gebiet der Woche ist jenes mit dem besten einzelnen Skitag
-const woche=()=>D.gebiete.filter(g=>S.fav.includes(g.id)).map(g=>T.filter(t=>g.tage[t]).map(t=>calc(g,t)).sort((a,b)=>b.score-a.score)[0]).filter(Boolean).sort((a,b)=>b.score-a.score);
+const woche=()=>D.gebiete.filter(g=>S.fav.includes(g.id)).map(g=>Z.filter(t=>g.tage[t]).map(t=>calc(g,t)).sort((a,b)=>b.score-a.score)[0]).filter(Boolean).sort((a,b)=>b.score-a.score);
 // Wettertext aus Bewölkung und Niederschlag am Vormittag, Mittag und Nachmittag
 const lage3=w=>w.wolken.map((c,i)=>w.nass[i]>=.5?(w.regen?'Regen':'Schneefall'):c<.35?'sonnig':c<.7?'teils bewölkt':'bewölkt');
 const gross=x=>x[0].toUpperCase()+x.slice(1);
 const himmel=w=>satz(...lage3(w));
 function satz(a,b,c){if(a===b&&b===c)return a;if(b===c)return`am Vormittag ${a}, ab Mittag ${b}`;if(a===b)return`bis 14 Uhr ${a}, dann ${c}`;if(a===c)return`${a}, am Mittag ${b}`;return`am Vormittag ${a}, am Mittag ${b}, später ${c}`}
 const wind=b=>b>=75?`Sturmböen bis ${b} km/h, Anlagen können stillstehen.`:b>=50?`Windig, Böen bis ${b} km/h.`:'';
-const frisch=(g,t)=>{const w=g.tage[t],k=iso(new Date(new Date(t+'T12:00').getTime()-864e5));return w.neu+(g.tage[k]?.neu??(g.schnee?.datum===k?g.schnee.neu:0))};
+// Neuschnee seit dem Vortag. Für heute zählt auch die Messung vom Morgen.
+const frisch=(g,t)=>{const w=g.tage[t];if(t===HEUTE&&g.schnee?.datum===t)return Math.max(w.neu,g.schnee.neu);const k=iso(new Date(new Date(t+'T12:00').getTime()-864e5));return w.neu+(g.tage[k]?.neu??(g.schnee?.datum===k?g.schnee.neu:0))};
 function schneeText(g,t){const w=g.tage[t],f=frisch(g,t);
 return f>=20&&w.tmax<=4?`Rund ${f} cm frischer Schnee, neben der Piste viel Tiefschnee.`:w.neu>=3?`Rund ${w.neu} cm Neuschnee.`:f>=10?`Rund ${f} cm frischer Schnee vom Vortag, tagsüber mild.`:w.tmax>=5?'Mild, der Schnee wird am Nachmittag weich.':''}
 const wetterText=(g,t)=>[gross(himmel(g.tage[t]))+'.',wind(g.tage[t].boe),schneeText(g,t)].filter(Boolean).join(' ');
@@ -65,7 +67,7 @@ const ring=n=>`<span class="ring"><svg viewBox="0 0 76 76" aria-hidden="true"><c
 const STUFEN=['','gering','mässig','erheblich','gross','sehr gross'];
 const stufe=([a,b])=>a===b?STUFEN[b]:`${STUFEN[a]} bis ${STUFEN[b]}`;
 function lawine(g,t){const l=g.lawine;if(!l||Date.now()>new Date(l.bis))return{x:'Kein aktuelles Lawinenbulletin'};
-const s=l.tage[t];return s?{s,tendenz:t!==l.tag,x:`Lawinengefahr ${stufe(s)}${t!==l.tag?' (Tendenz)':''}`}:{x:'Lawinenbulletin folgt am Vorabend'}}
+const s=l.tage[t];return s?{s,tendenz:t!==l.tag,x:`Lawinengefahr ${stufe(s)}${t!==l.tag?' (Tendenz)':''}`}:{x:t===HEUTE?'Für heute kein aktuelles Lawinenbulletin':'Lawinenbulletin folgt am Vorabend'}}
 const lawZeile=(g,t,k='')=>{const l=lawine(g,t);return`<span class="lw ${k}">${l.s?`<i data-s="${l.s[1]}">${l.s[1]}</i>`:'<i aria-hidden="true">–</i>'}${esc(l.x)}</span>`};
 function lawTeil(g,t){const l=lawine(g,t),b=g.lawine,ok=b&&Date.now()<=new Date(b.bis),n=l.s?.[1]||0;
 const bis=ok&&new Date(b.bis).toLocaleString('de-CH',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'});
@@ -76,13 +78,13 @@ ${ok?`${l.s&&!l.tendenz?'':`<p>Zurzeit gilt Stufe ${b.tage[b.tag][1]}, ${STUFEN[
 const vier=g=>{const p=g.pisten;return`<span class="vier"><span>Sonne<b>${esc(g.w.sonne)} h</b></span><span>Schnee<b>${g.schnee?esc(g.schnee.hs)+' cm':'k. A.'}</b></span><span>${p?.km&&!D.pistenbetrieb&&p.km[0]?'Pisten total':p?.km||!p?.anlagen?'Pisten offen':'Anlagen offen'}<b>${p?.km?esc(p.km[D.pistenbetrieb||!p.km[0]?0:1])+' km':p?.anlagen?esc(p.anlagen.join('/')):'k. A.'}</b></span><span>Tageskarte<b>${esc(fr(g.k))}</b></span></span>`};
 function karte(g,n,l){return`<button type="button" class="karte" data-g="${esc(g.id)}"><span class="o"><h3>${esc(nk(g))}</h3><span class="q">${Math.round(g.score)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg><small>${g.zu?'Zurzeit alle Pisten geschlossen':(n?`Platz ${n+1}`:'Lohnt sich am meisten')+(g.fahrt?`, ${esc(dauer(g.fahrt))} Fahrt`:'')}</small></span>${n||!warum(g,l[1])?'':`<span class="warum">${esc(warum(g,l[1]))}</span>`}<span class="wt">${esc(wetterText(g,g.t))}</span>${lawZeile(g,g.t)}${vier(g)}</button>`}
 const NK={villars:'Villars-Diablerets',andermatt:'Andermatt-Sedrun',champery:'Champéry',toggenburg:'Toggenburg'},nk=g=>NK[g.id]||g.name;
-const wt=t=>dat(t,{weekday:'short'}).replace('.',''),kurz=t=>dat(t,{day:'numeric',month:'numeric',year:'numeric'});
+const wt=t=>t===HEUTE?'Heute':dat(t,{weekday:'short'}).replace('.',''),kurz=t=>dat(t,{day:'numeric',month:'numeric',year:'numeric'});
 function start(B){const a=B[0],n=x=>Math.round(x.score),st=new Date(D.prognose);
-const tage=T.map(t=>rang(t)[0]),max=Math.max(...tage.map(x=>x?x.score:0));
+const tage=Z.map(t=>rang(t)[0]),max=Math.max(...tage.map(x=>x?x.score:0));
 return`<button type="button" class="hero" data-g="${esc(a.id)}" data-am="${esc(a.t)}"><span class="mark"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 19 6.500-12 4 7 2-3L21 19z"/></svg>SnowScout</b></span><span class="sieg"><span><p class="l">Lohnt sich diese Woche am meisten</p><h1 style="--n:${nk(a).length}">${esc(nk(a))}</h1><p>${esc(lang(a.t))}</p>${a.fahrt?`<p class="fa">${esc(dauer(a.fahrt))} Fahrt</p>`:''}</span>${ring(n(a))}</span></button>
 ${vier(a)}${warum(a,B[1])?`<p class="warum">${esc(warum(a,B[1]))}</p>`:''}<p class="hw">${esc(wetterText(a,a.t))}</p>${lawZeile(a,a.t,'start-lw')}<button class="haupt" type="button" data-g="${esc(a.id)}" data-am="${esc(a.t)}">Alle Details ansehen</button>
-<div class="ab"><h2>Die nächsten 7 Tage</h2></div><div class="saul">${tage.map((x,i)=>x?`<button type="button" data-woche="${esc(T[i])}" class="${x.score===max?'top':''}" aria-label="${esc(lang(T[i]))}: ${esc(x.name)}, ${n(x)} Punkte. Vergleich öffnen"><b>${n(x)}</b><i style="--h:${n(x)}%"></i>${esc(wt(T[i]))}</button>`:'<span></span>').join('')}</div>
-<div class="ab"><h2>Weitere Gebiete</h2>${B.length>1?`<button type="button" data-woche="${esc(a.t)}">Vergleichen</button>`:''}</div>${B.slice(1,4).map(x=>`<button type="button" class="reihe" data-g="${esc(x.id)}" data-am="${esc(x.t)}"><span><h3>${esc(nk(x))}</h3><small>${x.zu?'Zurzeit geschlossen':'Am besten am '+esc(dat(x.t,{weekday:'long'}))}</small></span><span class="p">${esc(fr(x.k))}</span><b>${n(x)}</b></button>`).join('')||'<p class="fein" style="margin:0 0 14px">Wähle weitere Gebiete, damit die App vergleichen kann.</p><button class="neben" type="button" data-v="einst">Skigebiete wählen</button>'}
+<div class="ab"><h2>Die nächsten 7 Tage</h2></div><div class="saul">${tage.map((x,i)=>x?`<button type="button" data-woche="${esc(Z[i])}" class="${x.score===max?'top':''}" aria-label="${esc(lang(Z[i]))}: ${esc(x.name)}, ${n(x)} Punkte. Vergleich öffnen"><b>${n(x)}</b><i style="--h:${n(x)}%"></i>${esc(wt(Z[i]))}</button>`:'<span></span>').join('')}</div>
+<div class="ab"><h2>Weitere Gebiete</h2>${B.length>1?`<button type="button" data-woche="${esc(a.t)}">Vergleichen</button>`:''}</div>${B.slice(1,4).map(x=>`<button type="button" class="reihe" data-g="${esc(x.id)}" data-am="${esc(x.t)}"><span><h3>${esc(nk(x))}</h3><small>${x.zu?'Zurzeit geschlossen':'Am besten '+esc(amTag(x.t))}</small></span><span class="p">${esc(fr(x.k))}</span><b>${n(x)}</b></button>`).join('')||'<p class="fein" style="margin:0 0 14px">Wähle weitere Gebiete, damit die App vergleichen kann.</p><button class="neben" type="button" data-v="einst">Skigebiete wählen</button>'}
 <p class="fein">Punkte von 0 bis 100 aus Schnee, Wetter und Preis. Prognose von ${esc(st.toLocaleString('de-CH',{weekday:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'}))}.</p>`}
 // Reiter Wetter: Sonne, Wind und Niederschlag der 7 Tage für ein gewähltes Gebiet, ohne Bewertung
 const ZEICHEN={regen:'<path d="M7.500 15h9.500a4 4 0 0 0 .5-8 6 6 0 0 0-11.500-.5A4.300 4.300 0 0 0 7.500 15zM8 18l-1 3M12.500 18l-1 3M17 18l-1 3"/>',schnee:'<path d="M7.500 15h9.500a4 4 0 0 0 .5-8 6 6 0 0 0-11.500-.5A4.300 4.300 0 0 0 7.500 15z"/><path d="M8 19h.01M12 21h.01M16 19h.01" stroke-width="2.600"/>',sonne:'<g class="so"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400"/></g>',teils:'<path class="so" d="M8 3v1.500M3 8h1.500M4.500 4.500l1 1M11.500 4.500l-1 1M5.500 10.300A3.200 3.200 0 1 1 11 7.300"/><path d="M9 20h8.500a3.500 3.500 0 0 0 .4-7 5.200 5.200 0 0 0-10-.6A3.800 3.800 0 0 0 9 20z"/>',wolken:'<path d="M7.500 19h9.500a4 4 0 0 0 .5-8 6 6 0 0 0-11.500-.5A4.300 4.300 0 0 0 7.500 19z"/>'};
@@ -97,7 +99,7 @@ function draw(){wetterSeite();const B=woche(),a=B[0],R=rang(tag);
 $('held').hidden=!a;$('neu').hidden=!!a;$('neu').style.marginTop='auto';$('start').classList.toggle('da',!!a);
 $('vtage').hidden=!a;$('vtage').innerHTML=T.map(t=>`<button type="button" data-t="${esc(t)}" aria-pressed="${t===tag}" aria-label="${esc(lang(t))}">${esc(wt(t))}<b>${esc(dat(t,{day:'numeric'}).replace('.',''))}</b></button>`).join('');
 if(a)$('held').innerHTML=start(B);
-$('vt').textContent=a?dat(tag,{weekday:'short',day:'numeric',month:'long'}):'';
+$('vt').textContent=a?tag===HEUTE?lang(tag):dat(tag,{weekday:'short',day:'numeric',month:'long'}):'';
 $('lage').hidden=!R.length;if(R.length)$('lage').innerHTML=gesamt(R);
 $('liste').innerHTML=R.map(karte).join('')||nichts;
 $('oh').textContent=S.ort?'Die Fahrzeit mit dem Auto wird angezeigt. Sie zählt nicht für die Punkte.':'Freiwillig. Damit siehst du die Fahrzeit mit dem Auto.';
@@ -133,12 +135,16 @@ function ortWahl(o){S.ort={n:`${o.p} ${o.n}`,m:Object.fromEntries(O.ids.map((id,
 
 function alter(a,von){S.alter=a;save();if(!von)felder();draw()}
 function waehle(t){tag=t;draw()}
-zeige('start');
+zeige('start');if($('version'))$('version').textContent=`Version ${VERSION}, ${STAND}`;
 fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{D=d;
-const n=new Date(),h=iso(n),e7=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate()+7));T=[...new Set(D.gebiete.flatMap(g=>Object.keys(g.tage)))].sort().filter(t=>t<=e7&&(t>h||t===h&&n.getHours()<11)).slice(0,7);if(!T.length)throw 0;
-tag=woche()[0]?.t||T[0];
+const n=new Date(),h=iso(n),e7=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate()+7));HEUTE=h;T=[...new Set(D.gebiete.flatMap(g=>Object.keys(g.tage)))].sort().filter(t=>t>=h&&t<=e7);
+// Die Empfehlung auf der Startseite zählt heute nur bis 11 Uhr mit
+Z=T.filter(t=>t>h||n.getHours()<11).slice(0,7);if(!Z.length)throw 0;
+tag=woche()[0]?.t||Z[0];
 $('ps').textContent=PS();$('pi').textContent=`Die Pistendaten wurden am ${pam()} abgefragt${D.pistenbetrieb?'':'. Weil abends schon vieles geschlossen ist, rechnen die Punkte bis zur nächsten Meldung am Tag mit mindestens der Hälfte jedes Gebiets'}.`;const st=new Date(D.prognose);$('stand').textContent=`Prognose von ${st.toLocaleString('de-CH',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Zurich'})}.${Date.now()-st>36*36e5?' Achtung: Die Daten sind älter als eineinhalb Tage.':''}`;
 felder();liste();waehle(tag);
+// Vom Home-Bildschirm bleibt die App oft lange offen: beim Zurückkommen neu laden, wenn ein neuer Tag begonnen hat oder die Daten über eine Stunde alt sind
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(iso(new Date())!==h||Date.now()-n>36e5))location.reload()});
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
 if(x.o)ortWahl(treffer[x.o]);else if(x.v){felder();zeige(x.v)}else if(x.woche){waehle(x.woche);zeige('vergleich');$('vergleich').scrollTop=0}else if(x.t){waehle(x.t);const d=$('dlg').open;if(d)detail(offen);(d?$('blatt'):$('vtage')).querySelector('[aria-pressed=true]').focus({preventScroll:true})}else if(x.w){wo=x.w;wetterSeite();const c=$('wwahl').querySelector('[aria-pressed=true]');c.focus({preventScroll:true});c.scrollIntoView({block:'nearest',inline:'center'})}else if(x.g){if(x.am)waehle(x.am);detail(x.g)}
 else if(x.f){const an=!S.fav.includes(x.f);S.fav=an?[...S.fav,x.f]:S.fav.filter(i=>i!==x.f);b.setAttribute('aria-pressed',an);b.nextElementSibling.hidden=!an;save();draw()}
