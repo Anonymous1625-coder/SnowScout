@@ -383,7 +383,7 @@
 }
 },
 "pisten": {
-"am": "2026-12-25T12:26+01:00",
+"am": "2026-12-25T12:28+01:00",
 "betrieb": true,
 "gebiete": {
 "adelboden": {
@@ -517,8 +517,14 @@
 ]
 },
 "glacier": {
-"km": null,
-"anlagen": null
+"km": [
+3.3,
+31.1
+],
+"anlagen": [
+2,
+13
+]
 },
 "gstaad": {
 "km": [
@@ -530,19 +536,15 @@
 44
 ]
 },
-"ybrig": {
+"jungfrau": {
 "km": [
-3.0,
-10.0
+153.9,
+200.4
 ],
 "anlagen": [
-4,
-4
+55,
+62
 ]
-},
-"jungfrau": {
-"km": null,
-"anlagen": null
 },
 "klewenalp": {
 "km": [
