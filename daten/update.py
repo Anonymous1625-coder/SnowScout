@@ -99,7 +99,7 @@ for g in G:
     lp=live["preise"].get(g[0],{})
     for t in tage:
         neu=lp.get("tage",{}).get(t);tage[t]["preis"],tage[t]["preisstand"]=tagespreis(g,t,neu)
-        if tage[t]["preisstand"]=="tag":tage[t]["preisam"]=lp["am"] if neu else STAND_ISO;tage[t]["anteilig"]="Jugendliche" not in (neu or {})
+        if tage[t]["preisstand"]=="tag":tage[t]["preisam"]=lp.get("aelter",{}).get(t,lp["am"]) if neu else STAND_ISO;tage[t]["anteilig"]="Jugendliche" not in (neu or {})
     out.append({"id":g[0],"name":g[1],"kt":g[2],"web":g[6],"preisart":g[8],"quelle":g[9],"pisten":PI["gebiete"].get(g[0]),"notiz":g[10],"lawine":law.get(g[0]),
       "punkt":f'{p["point_name"].strip()}, {round(float(p["point_height_masl"]))} m',"tage":tage,
       "schnee":sn and {"hs":round(sn["HS"]),"neu":round(sn["HN_1D"] or 0),"datum":sn["measure_date"][:10],"station":f'{s["label"]}, {round(s["elevation"])} m',"km":round(dist(g[3],g[4],s["lat"],s["lon"]))}})

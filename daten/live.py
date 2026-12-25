@@ -75,8 +75,10 @@ def engadin(tage):
 PREISE={"engadin":engadin,"laax":pricenow(1190144,"e3570742-351d-420b-8f86-ab31a1363e10",{E:"adult",J:"teen",K:"child"}),"titlis":pricenow(180000,"dbe49cb5-8c06-498a-901c-fbf65d1166e5",{E:"adult_age20to999"}),"toggenburg":pricenow(110000,"57a22950-c9ed-4a1d-b7e9-a18edccc65a5",{E:"adult",J:"teen",K:"child"}),
 "adelboden":adelboden,"aletsch":aletsch,"arosa":arosa,"zermatt":zermatt,"scuol":scuol,"savognin":savognin}
 # Kennungen bei snow.myswitzerland.com. In runden Klammern: Teilgebiete, die zusammengezählt werden.
-# In eckigen Klammern: Das Ticket gilt nur für eines davon, es zählt jenes mit mehr offenen Pisten, abends das grössere.
-PISTEN={"adelboden":(102,94),"aletsch":183,"andermatt":(125,130),"anzere":145,"arosa":123,"champery":13,"charmey":4,"crans":142,"davos":[379,376],"elm":49,"engadin":65,"titlis":73,"flums":113,"glacier":188,"gstaad":227,"ybrig":287,"jungfrau":228,"klewenalp":110,"laax":67,"paccots":151,"leukerbad":83,"leysin":330,"hasliberg":225,"frutt":24,"moleson":76,"obersaxen":64,"pizol":41,"saasfee":176,"savognin":129,"scuol":60,"soerenberg":107,"stoos":19,"toggenburg":203,"verbier":132,"villars":3,"zermatt":170}
+# In eckigen Klammern: Nur eine Kennung zählt, tagsüber jene mit mehr offenen Pisten, abends jene mit dem grösseren Pistennetz.
+# Davos: Das Ticket gilt für einen Berg. Jungfrau: Mehrere Orte melden dieselbe Region, oft nicht alle. Glacier: Kennung wechselt.
+# Hoch-Ybrig fehlt, dort meldet nur das kleine Oberiberg.
+PISTEN={"adelboden":(102,94),"aletsch":183,"andermatt":(125,130),"anzere":145,"arosa":123,"champery":13,"charmey":4,"crans":142,"davos":[379,376],"elm":49,"engadin":65,"titlis":73,"flums":113,"glacier":[188,3000188],"gstaad":227,"jungfrau":[93,91,228],"klewenalp":110,"laax":67,"paccots":151,"leukerbad":83,"leysin":330,"hasliberg":225,"frutt":24,"moleson":76,"obersaxen":64,"pizol":41,"saasfee":176,"savognin":129,"scuol":60,"soerenberg":107,"stoos":19,"toggenburg":203,"verbier":132,"villars":3,"zermatt":170}
 def pisten(betrieb):
     r={}
     for s in range(1,9):
@@ -106,7 +108,10 @@ def erneuern(tage):
         try:
             p={t:v for t,v in f(tage).items() if t in tage and v.get(E) and all(5<=x<=250 for x in v.values())}
             if not p:raise ValueError("keine Preise")
-            L["preise"][i]={"am":jetzt.strftime("%Y-%m-%d"),"tage":p}
+            neu={"am":jetzt.strftime("%Y-%m-%d"),"tage":p};alt=L["preise"].get(i)
+            # Viele Shops verkaufen heute nicht mehr. Dann bleibt der zuletzt gesehene Preis für heute, mit seinem Datum.
+            if tage[0] not in p and alt and tage[0] in alt["tage"]:p[tage[0]]=alt["tage"][tage[0]];neu["aelter"]={tage[0]:alt.get("aelter",{}).get(tage[0],alt["am"])}
+            L["preise"][i]=neu
         except Exception as e:weg.append(f"{i}: {type(e).__name__} {e}"[:120])
     # Viele Gebiete melden live, also abends und nachts fast alles geschlossen. Nur Werte aus dem Tagesbetrieb zählen.
     betrieb=9<=jetzt.hour<15
