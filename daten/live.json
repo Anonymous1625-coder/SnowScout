@@ -97,13 +97,13 @@
 "Erwachsene": 89
 },
 "2026-12-26": {
-"Erwachsene": 79
+"Erwachsene": 81
 },
 "2026-12-27": {
 "Erwachsene": 73
 },
 "2026-12-28": {
-"Erwachsene": 73
+"Erwachsene": 75
 },
 "2026-12-29": {
 "Erwachsene": 73
@@ -133,13 +133,13 @@
 "Kinder": 56
 },
 "2026-12-27": {
-"Erwachsene": 109,
-"Jugendliche": 93,
-"Kinder": 55
-},
-"2026-12-28": {
 "Erwachsene": 110,
 "Jugendliche": 94,
+"Kinder": 56
+},
+"2026-12-28": {
+"Erwachsene": 111,
+"Jugendliche": 95,
 "Kinder": 56
 },
 "2026-12-29": {
@@ -313,9 +313,6 @@
 "titlis": {
 "am": "2026-12-25",
 "tage": {
-"2026-12-25": {
-"Erwachsene": 77.5
-},
 "2026-12-26": {
 "Erwachsene": 82.5
 },
@@ -336,17 +333,18 @@
 },
 "2027-01-01": {
 "Erwachsene": 74.5
+},
+"2026-12-25": {
+"Erwachsene": 77.5
 }
+},
+"aelter": {
+"2026-12-25": "2026-12-25"
 }
 },
 "toggenburg": {
 "am": "2026-12-25",
 "tage": {
-"2026-12-25": {
-"Erwachsene": 62.5,
-"Jugendliche": 53.0,
-"Kinder": 31.5
-},
 "2026-12-26": {
 "Erwachsene": 67.0,
 "Jugendliche": 57.0,
@@ -381,7 +379,15 @@
 "Erwachsene": 63.5,
 "Jugendliche": 54.0,
 "Kinder": 32.0
+},
+"2026-12-25": {
+"Erwachsene": 62.5,
+"Jugendliche": 53.0,
+"Kinder": 31.5
 }
+},
+"aelter": {
+"2026-12-25": "2026-12-25"
 }
 }
 },
