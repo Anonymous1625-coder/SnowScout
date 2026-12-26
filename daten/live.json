@@ -97,7 +97,7 @@
 "Erwachsene": 89
 },
 "2026-12-27": {
-"Erwachsene": 73
+"Erwachsene": 75
 },
 "2026-12-28": {
 "Erwachsene": 75
@@ -128,34 +128,34 @@
 "Kinder": 56
 },
 "2026-12-27": {
-"Erwachsene": 111,
-"Jugendliche": 95,
-"Kinder": 56
-},
-"2026-12-28": {
 "Erwachsene": 112,
 "Jugendliche": 96,
 "Kinder": 57
 },
+"2026-12-28": {
+"Erwachsene": 113,
+"Jugendliche": 97,
+"Kinder": 57
+},
 "2026-12-29": {
-"Erwachsene": 111,
-"Jugendliche": 95,
-"Kinder": 56
+"Erwachsene": 113,
+"Jugendliche": 97,
+"Kinder": 57
 },
 "2026-12-30": {
-"Erwachsene": 111,
-"Jugendliche": 95,
-"Kinder": 56
+"Erwachsene": 112,
+"Jugendliche": 96,
+"Kinder": 57
 },
 "2026-12-31": {
-"Erwachsene": 110,
-"Jugendliche": 94,
+"Erwachsene": 111,
+"Jugendliche": 95,
 "Kinder": 56
 },
 "2027-01-01": {
-"Erwachsene": 109,
-"Jugendliche": 93,
-"Kinder": 55
+"Erwachsene": 110,
+"Jugendliche": 94,
+"Kinder": 56
 },
 "2027-01-02": {
 "Erwachsene": 104,
@@ -273,11 +273,6 @@
 "laax": {
 "am": "2026-12-26",
 "tage": {
-"2026-12-26": {
-"Erwachsene": 119.5,
-"Jugendliche": 80.0,
-"Kinder": 42.0
-},
 "2026-12-27": {
 "Erwachsene": 108.0,
 "Jugendliche": 72.5,
@@ -312,15 +307,20 @@
 "Erwachsene": 97.5,
 "Jugendliche": 65.5,
 "Kinder": 34.0
+},
+"2026-12-26": {
+"Erwachsene": 119.5,
+"Jugendliche": 80.0,
+"Kinder": 42.0
 }
+},
+"aelter": {
+"2026-12-26": "2026-12-26"
 }
 },
 "titlis": {
 "am": "2026-12-26",
 "tage": {
-"2026-12-26": {
-"Erwachsene": 86.0
-},
 "2026-12-27": {
 "Erwachsene": 79.5
 },
@@ -341,17 +341,18 @@
 },
 "2027-01-02": {
 "Erwachsene": 75.0
+},
+"2026-12-26": {
+"Erwachsene": 86.0
 }
+},
+"aelter": {
+"2026-12-26": "2026-12-26"
 }
 },
 "toggenburg": {
 "am": "2026-12-26",
 "tage": {
-"2026-12-26": {
-"Erwachsene": 72.5,
-"Jugendliche": 61.5,
-"Kinder": 36.5
-},
 "2026-12-27": {
 "Erwachsene": 65.5,
 "Jugendliche": 55.5,
@@ -386,7 +387,15 @@
 "Erwachsene": 64.5,
 "Jugendliche": 55.0,
 "Kinder": 32.5
+},
+"2026-12-26": {
+"Erwachsene": 72.5,
+"Jugendliche": 61.5,
+"Kinder": 36.5
 }
+},
+"aelter": {
+"2026-12-26": "2026-12-26"
 }
 }
 },
