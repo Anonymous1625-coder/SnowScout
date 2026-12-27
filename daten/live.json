@@ -103,7 +103,7 @@
 "Erwachsene": 79
 },
 "2026-12-30": {
-"Erwachsene": 69
+"Erwachsene": 71
 },
 "2026-12-31": {
 "Erwachsene": 69
@@ -128,34 +128,34 @@
 "Kinder": 57
 },
 "2026-12-28": {
-"Erwachsene": 113,
-"Jugendliche": 97,
-"Kinder": 57
+"Erwachsene": 116,
+"Jugendliche": 99,
+"Kinder": 59
 },
 "2026-12-29": {
+"Erwachsene": 115,
+"Jugendliche": 98,
+"Kinder": 58
+},
+"2026-12-30": {
+"Erwachsene": 114,
+"Jugendliche": 97,
+"Kinder": 58
+},
+"2026-12-31": {
 "Erwachsene": 113,
 "Jugendliche": 97,
 "Kinder": 57
 },
-"2026-12-30": {
-"Erwachsene": 112,
-"Jugendliche": 96,
-"Kinder": 57
-},
-"2026-12-31": {
+"2027-01-01": {
 "Erwachsene": 111,
 "Jugendliche": 95,
 "Kinder": 56
 },
-"2027-01-01": {
-"Erwachsene": 110,
-"Jugendliche": 94,
-"Kinder": 56
-},
 "2027-01-02": {
-"Erwachsene": 104,
-"Jugendliche": 89,
-"Kinder": 53
+"Erwachsene": 106,
+"Jugendliche": 90,
+"Kinder": 54
 },
 "2027-01-03": {
 "Erwachsene": 104,
@@ -388,7 +388,7 @@
 }
 },
 "pisten": {
-"am": "2026-12-26T13:10+01:00",
+"am": "2026-12-27T11:14+01:00",
 "betrieb": true,
 "gebiete": {
 "adelboden": {
@@ -433,17 +433,17 @@
 },
 "arosa": {
 "km": [
-143.4,
+152.6,
 224.9
 ],
 "anlagen": [
-41,
+42,
 43
 ]
 },
 "champery": {
 "km": [
-79.3,
+75.5,
 688.9
 ],
 "anlagen": [
@@ -457,7 +457,7 @@
 30.0
 ],
 "anlagen": [
-5,
+4,
 7
 ]
 },
@@ -473,7 +473,7 @@
 },
 "davos": {
 "km": [
-83.4,
+86.8,
 102.0
 ],
 "anlagen": [
@@ -493,7 +493,7 @@
 },
 "engadin": {
 "km": [
-232.5,
+247.1,
 330.3
 ],
 "anlagen": [
@@ -523,21 +523,21 @@
 },
 "glacier": {
 "km": [
-23.3,
+0.0,
 31.1
 ],
 "anlagen": [
-10,
+2,
 13
 ]
 },
 "gstaad": {
 "km": [
-146.7,
+123.4,
 204.0
 ],
 "anlagen": [
-37,
+29,
 44
 ]
 },
@@ -563,11 +563,11 @@
 },
 "laax": {
 "km": [
-114.3,
+100.6,
 216.0
 ],
 "anlagen": [
-23,
+21,
 26
 ]
 },
@@ -583,17 +583,17 @@
 },
 "leukerbad": {
 "km": [
-37.0,
+43.8,
 53.2
 ],
 "anlagen": [
-15,
+14,
 16
 ]
 },
 "leysin": {
 "km": [
-70.3,
+70.5,
 98.9
 ],
 "anlagen": [
@@ -603,7 +603,7 @@
 },
 "hasliberg": {
 "km": [
-39.3,
+37.1,
 60.0
 ],
 "anlagen": [
@@ -617,7 +617,7 @@
 39.6
 ],
 "anlagen": [
-16,
+15,
 16
 ]
 },
@@ -657,7 +657,7 @@
 101.0
 ],
 "anlagen": [
-17,
+18,
 23
 ]
 },
@@ -673,17 +673,17 @@
 },
 "scuol": {
 "km": [
-42.0,
+54.5,
 70.0
 ],
 "anlagen": [
-11,
+12,
 12
 ]
 },
 "soerenberg": {
 "km": [
-26.6,
+22.6,
 42.0
 ],
 "anlagen": [
@@ -713,7 +713,7 @@
 },
 "verbier": {
 "km": [
-277.1,
+273.1,
 297.9
 ],
 "anlagen": [
@@ -733,12 +733,12 @@
 },
 "zermatt": {
 "km": [
-241.5,
+108.6,
 361.0
 ],
 "anlagen": [
-43,
-52
+23,
+33
 ]
 }
 }
