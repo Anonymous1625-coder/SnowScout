@@ -97,16 +97,16 @@
 "Erwachsene": 89
 },
 "2026-12-29": {
-"Erwachsene": 86
+"Erwachsene": 89
 },
 "2026-12-30": {
-"Erwachsene": 73
+"Erwachsene": 75
 },
 "2026-12-31": {
 "Erwachsene": 71
 },
 "2027-01-01": {
-"Erwachsene": 73
+"Erwachsene": 75
 },
 "2027-01-02": {
 "Erwachsene": 71
@@ -138,19 +138,19 @@
 "Kinder": 59
 },
 "2026-12-31": {
-"Erwachsene": 116,
-"Jugendliche": 99,
+"Erwachsene": 117,
+"Jugendliche": 100,
 "Kinder": 59
 },
 "2027-01-01": {
-"Erwachsene": 114,
-"Jugendliche": 97,
+"Erwachsene": 115,
+"Jugendliche": 98,
 "Kinder": 58
 },
 "2027-01-02": {
-"Erwachsene": 107,
-"Jugendliche": 91,
-"Kinder": 54
+"Erwachsene": 109,
+"Jugendliche": 93,
+"Kinder": 55
 },
 "2027-01-03": {
 "Erwachsene": 104,
@@ -241,9 +241,6 @@
 "engadin": {
 "am": "2026-12-28",
 "tage": {
-"2026-12-28": {
-"Erwachsene": 135.5
-},
 "2026-12-29": {
 "Erwachsene": 135.0
 },
@@ -264,17 +261,18 @@
 },
 "2027-01-04": {
 "Erwachsene": 99.0
+},
+"2026-12-28": {
+"Erwachsene": 135.5
 }
+},
+"aelter": {
+"2026-12-28": "2026-12-28"
 }
 },
 "laax": {
 "am": "2026-12-28",
 "tage": {
-"2026-12-28": {
-"Erwachsene": 116.5,
-"Jugendliche": 78.0,
-"Kinder": 41.0
-},
 "2026-12-29": {
 "Erwachsene": 124.0,
 "Jugendliche": 83.0,
@@ -309,15 +307,20 @@
 "Erwachsene": 93.5,
 "Jugendliche": 62.5,
 "Kinder": 32.5
+},
+"2026-12-28": {
+"Erwachsene": 116.5,
+"Jugendliche": 78.0,
+"Kinder": 41.0
 }
+},
+"aelter": {
+"2026-12-28": "2026-12-28"
 }
 },
 "titlis": {
 "am": "2026-12-28",
 "tage": {
-"2026-12-28": {
-"Erwachsene": 87.0
-},
 "2026-12-29": {
 "Erwachsene": 86.5
 },
@@ -338,17 +341,18 @@
 },
 "2027-01-04": {
 "Erwachsene": 71.5
+},
+"2026-12-28": {
+"Erwachsene": 87.0
 }
+},
+"aelter": {
+"2026-12-28": "2026-12-28"
 }
 },
 "toggenburg": {
 "am": "2026-12-28",
 "tage": {
-"2026-12-28": {
-"Erwachsene": 71.0,
-"Jugendliche": 60.5,
-"Kinder": 35.5
-},
 "2026-12-29": {
 "Erwachsene": 72.0,
 "Jugendliche": 61.0,
@@ -383,7 +387,15 @@
 "Erwachsene": 57.5,
 "Jugendliche": 49.0,
 "Kinder": 29.0
+},
+"2026-12-28": {
+"Erwachsene": 71.0,
+"Jugendliche": 60.5,
+"Kinder": 35.5
 }
+},
+"aelter": {
+"2026-12-28": "2026-12-28"
 }
 }
 },
