@@ -138,9 +138,9 @@
 "Kinder": 59
 },
 "2027-01-01": {
-"Erwachsene": 115,
-"Jugendliche": 98,
-"Kinder": 58
+"Erwachsene": 116,
+"Jugendliche": 99,
+"Kinder": 59
 },
 "2027-01-02": {
 "Erwachsene": 109,
@@ -148,9 +148,9 @@
 "Kinder": 55
 },
 "2027-01-03": {
-"Erwachsene": 104,
-"Jugendliche": 89,
-"Kinder": 53
+"Erwachsene": 106,
+"Jugendliche": 90,
+"Kinder": 54
 },
 "2027-01-04": {
 "Erwachsene": 94,
@@ -241,9 +241,6 @@
 "engadin": {
 "am": "2026-12-29",
 "tage": {
-"2026-12-29": {
-"Erwachsene": 139.0
-},
 "2026-12-30": {
 "Erwachsene": 134.5
 },
@@ -264,7 +261,13 @@
 },
 "2027-01-05": {
 "Erwachsene": 94.5
+},
+"2026-12-29": {
+"Erwachsene": 139.0
 }
+},
+"aelter": {
+"2026-12-29": "2026-12-29"
 }
 },
 "laax": {
@@ -388,7 +391,7 @@
 }
 },
 "pisten": {
-"am": "2026-12-29T11:29+01:00",
+"am": "2026-12-29T13:24+01:00",
 "betrieb": true,
 "gebiete": {
 "adelboden": {
@@ -563,7 +566,7 @@
 },
 "laax": {
 "km": [
-114.6,
+117.4,
 216.0
 ],
 "anlagen": [
