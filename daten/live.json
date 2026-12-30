@@ -97,7 +97,7 @@
 "Erwachsene": 89
 },
 "2026-12-31": {
-"Erwachsene": 71
+"Erwachsene": 73
 },
 "2027-01-01": {
 "Erwachsene": 79
@@ -115,7 +115,7 @@
 "Erwachsene": 71
 },
 "2027-01-06": {
-"Erwachsene": 67
+"Erwachsene": 69
 }
 }
 },
@@ -133,8 +133,8 @@
 "Kinder": 59
 },
 "2027-01-01": {
-"Erwachsene": 116,
-"Jugendliche": 99,
+"Erwachsene": 117,
+"Jugendliche": 100,
 "Kinder": 59
 },
 "2027-01-02": {
@@ -273,11 +273,6 @@
 "laax": {
 "am": "2026-12-30",
 "tage": {
-"2026-12-30": {
-"Erwachsene": 125.0,
-"Jugendliche": 84.0,
-"Kinder": 44.0
-},
 "2026-12-31": {
 "Erwachsene": 113.0,
 "Jugendliche": 75.5,
@@ -312,15 +307,20 @@
 "Erwachsene": 90.5,
 "Jugendliche": 60.5,
 "Kinder": 31.5
+},
+"2026-12-30": {
+"Erwachsene": 125.0,
+"Jugendliche": 84.0,
+"Kinder": 44.0
 }
+},
+"aelter": {
+"2026-12-30": "2026-12-30"
 }
 },
 "titlis": {
 "am": "2026-12-30",
 "tage": {
-"2026-12-30": {
-"Erwachsene": 89.0
-},
 "2026-12-31": {
 "Erwachsene": 81.5
 },
@@ -341,17 +341,18 @@
 },
 "2027-01-06": {
 "Erwachsene": 69.5
+},
+"2026-12-30": {
+"Erwachsene": 89.0
 }
+},
+"aelter": {
+"2026-12-30": "2026-12-30"
 }
 },
 "toggenburg": {
 "am": "2026-12-30",
 "tage": {
-"2026-12-30": {
-"Erwachsene": 75.0,
-"Jugendliche": 64.0,
-"Kinder": 37.5
-},
 "2026-12-31": {
 "Erwachsene": 68.5,
 "Jugendliche": 58.0,
@@ -386,7 +387,15 @@
 "Erwachsene": 59.0,
 "Jugendliche": 50.0,
 "Kinder": 29.5
+},
+"2026-12-30": {
+"Erwachsene": 75.0,
+"Jugendliche": 64.0,
+"Kinder": 37.5
 }
+},
+"aelter": {
+"2026-12-30": "2026-12-30"
 }
 }
 },
