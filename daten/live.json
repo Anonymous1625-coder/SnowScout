@@ -1,17 +1,12 @@
 {
 "preise": {
 "adelboden": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
+"2026-12-30": {
 "Erwachsene": 89.0,
 "Jugendliche": 62.0,
 "Kinder": 36.0
-},
-"2026-12-30": {
-"Erwachsene": 86.0,
-"Jugendliche": 60.0,
-"Kinder": 34.0
 },
 "2026-12-31": {
 "Erwachsene": 82.0,
@@ -19,26 +14,31 @@
 "Kinder": 33.0
 },
 "2027-01-01": {
+"Erwachsene": 82.0,
+"Jugendliche": 57.0,
+"Kinder": 33.0
+},
+"2027-01-02": {
 "Erwachsene": 80.0,
 "Jugendliche": 56.0,
 "Kinder": 32.0
 },
-"2027-01-02": {
-"Erwachsene": 76.0,
-"Jugendliche": 53.0,
+"2027-01-03": {
+"Erwachsene": 74.0,
+"Jugendliche": 52.0,
 "Kinder": 30.0
 },
-"2027-01-03": {
-"Erwachsene": 73.0,
-"Jugendliche": 51.0,
-"Kinder": 29.0
-},
 "2027-01-04": {
-"Erwachsene": 73.0,
-"Jugendliche": 51.0,
-"Kinder": 29.0
+"Erwachsene": 74.0,
+"Jugendliche": 52.0,
+"Kinder": 30.0
 },
 "2027-01-05": {
+"Erwachsene": 72.0,
+"Jugendliche": 50.0,
+"Kinder": 29.0
+},
+"2027-01-06": {
 "Erwachsene": 72.0,
 "Jugendliche": 50.0,
 "Kinder": 29.0
@@ -46,21 +46,16 @@
 }
 },
 "aletsch": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
-"Erwachsene": 89,
-"Jugendliche": 75,
-"Kinder": 44
-},
 "2026-12-30": {
-"Erwachsene": 85,
-"Jugendliche": 73,
+"Erwachsene": 87,
+"Jugendliche": 74,
 "Kinder": 43
 },
 "2026-12-31": {
-"Erwachsene": 81,
-"Jugendliche": 69,
+"Erwachsene": 82,
+"Jugendliche": 70,
 "Kinder": 41
 },
 "2027-01-01": {
@@ -69,21 +64,26 @@
 "Kinder": 40
 },
 "2027-01-02": {
-"Erwachsene": 74,
-"Jugendliche": 63,
-"Kinder": 37
+"Erwachsene": 77,
+"Jugendliche": 65,
+"Kinder": 39
 },
 "2027-01-03": {
-"Erwachsene": 75,
-"Jugendliche": 64,
-"Kinder": 37
+"Erwachsene": 77,
+"Jugendliche": 65,
+"Kinder": 39
 },
 "2027-01-04": {
+"Erwachsene": 78,
+"Jugendliche": 66,
+"Kinder": 39
+},
+"2027-01-05": {
 "Erwachsene": 76,
 "Jugendliche": 65,
 "Kinder": 38
 },
-"2027-01-05": {
+"2027-01-06": {
 "Erwachsene": 75,
 "Jugendliche": 64,
 "Kinder": 37
@@ -91,19 +91,16 @@
 }
 },
 "arosa": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
-"Erwachsene": 89
-},
 "2026-12-30": {
-"Erwachsene": 79
+"Erwachsene": 89
 },
 "2026-12-31": {
 "Erwachsene": 71
 },
 "2027-01-01": {
-"Erwachsene": 77
+"Erwachsene": 79
 },
 "2027-01-02": {
 "Erwachsene": 73
@@ -112,21 +109,19 @@
 "Erwachsene": 71
 },
 "2027-01-04": {
-"Erwachsene": 75
+"Erwachsene": 77
 },
 "2027-01-05": {
 "Erwachsene": 69
+},
+"2027-01-06": {
+"Erwachsene": 67
 }
 }
 },
 "zermatt": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
-"Erwachsene": 117,
-"Jugendliche": 100,
-"Kinder": 59
-},
 "2026-12-30": {
 "Erwachsene": 117,
 "Jugendliche": 100,
@@ -161,15 +156,17 @@
 "Erwachsene": 94,
 "Jugendliche": 81,
 "Kinder": 48
+},
+"2027-01-06": {
+"Erwachsene": 94,
+"Jugendliche": 81,
+"Kinder": 48
 }
 }
 },
 "scuol": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
-"Erwachsene": 68.0
-},
 "2026-12-30": {
 "Erwachsene": 68.0
 },
@@ -180,103 +177,103 @@
 "Erwachsene": 68.0
 },
 "2027-01-02": {
-"Erwachsene": 67.5
+"Erwachsene": 68.0
 },
 "2027-01-03": {
-"Erwachsene": 67.0
+"Erwachsene": 67.5
 },
 "2027-01-04": {
 "Erwachsene": 67.0
 },
 "2027-01-05": {
+"Erwachsene": 67.0
+},
+"2027-01-06": {
 "Erwachsene": 67.0
 }
 }
 },
 "savognin": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
-"2026-12-29": {
+"2026-12-30": {
 "Erwachsene": 79.0,
 "Jugendliche": 71.0,
 "Kinder": 43.5
 },
-"2026-12-30": {
-"Erwachsene": 76.0,
-"Jugendliche": 68.5,
-"Kinder": 42.0
-},
 "2026-12-31": {
-"Erwachsene": 72.0,
-"Jugendliche": 65.0,
-"Kinder": 39.5
+"Erwachsene": 74.0,
+"Jugendliche": 66.5,
+"Kinder": 40.5
 },
 "2027-01-01": {
-"Erwachsene": 73.5,
-"Jugendliche": 66.0,
+"Erwachsene": 74.0,
+"Jugendliche": 66.5,
 "Kinder": 40.5
 },
 "2027-01-02": {
-"Erwachsene": 68.5,
-"Jugendliche": 61.5,
-"Kinder": 37.5
+"Erwachsene": 71.0,
+"Jugendliche": 64.0,
+"Kinder": 39.0
 },
 "2027-01-03": {
-"Erwachsene": 66.0,
-"Jugendliche": 59.5,
-"Kinder": 36.5
+"Erwachsene": 67.0,
+"Jugendliche": 60.5,
+"Kinder": 37.0
 },
 "2027-01-04": {
-"Erwachsene": 65.5,
-"Jugendliche": 59.0,
-"Kinder": 36.0
+"Erwachsene": 67.0,
+"Jugendliche": 60.5,
+"Kinder": 37.0
 },
 "2027-01-05": {
 "Erwachsene": 63.5,
 "Jugendliche": 57.0,
 "Kinder": 35.0
+},
+"2027-01-06": {
+"Erwachsene": 61.5,
+"Jugendliche": 55.5,
+"Kinder": 34.0
 }
 }
 },
 "engadin": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
 "2026-12-30": {
-"Erwachsene": 134.5
+"Erwachsene": 137.0
 },
 "2026-12-31": {
-"Erwachsene": 126.5
+"Erwachsene": 127.0
 },
 "2027-01-01": {
-"Erwachsene": 124.0
+"Erwachsene": 130.0
 },
 "2027-01-02": {
-"Erwachsene": 114.5
+"Erwachsene": 120.5
 },
 "2027-01-03": {
-"Erwachsene": 105.5
+"Erwachsene": 106.0
 },
 "2027-01-04": {
-"Erwachsene": 100.5
+"Erwachsene": 101.5
 },
 "2027-01-05": {
-"Erwachsene": 94.5
+"Erwachsene": 96.5
 },
-"2026-12-29": {
-"Erwachsene": 139.0
+"2027-01-06": {
+"Erwachsene": 92.0
 }
-},
-"aelter": {
-"2026-12-29": "2026-12-29"
 }
 },
 "laax": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
 "2026-12-30": {
-"Erwachsene": 122.5,
-"Jugendliche": 82.0,
-"Kinder": 43.0
+"Erwachsene": 125.0,
+"Jugendliche": 84.0,
+"Kinder": 44.0
 },
 "2026-12-31": {
 "Erwachsene": 113.0,
@@ -289,84 +286,78 @@
 "Kinder": 37.5
 },
 "2027-01-02": {
-"Erwachsene": 101.5,
-"Jugendliche": 68.0,
-"Kinder": 35.5
+"Erwachsene": 106.0,
+"Jugendliche": 71.0,
+"Kinder": 37.0
 },
 "2027-01-03": {
-"Erwachsene": 94.0,
-"Jugendliche": 63.0,
-"Kinder": 33.0
+"Erwachsene": 96.5,
+"Jugendliche": 64.5,
+"Kinder": 34.0
 },
 "2027-01-04": {
-"Erwachsene": 94.0,
-"Jugendliche": 63.0,
-"Kinder": 33.0
+"Erwachsene": 97.5,
+"Jugendliche": 65.5,
+"Kinder": 34.0
 },
 "2027-01-05": {
-"Erwachsene": 89.5,
-"Jugendliche": 60.0,
+"Erwachsene": 92.0,
+"Jugendliche": 61.5,
+"Kinder": 32.0
+},
+"2027-01-06": {
+"Erwachsene": 90.5,
+"Jugendliche": 60.5,
 "Kinder": 31.5
-},
-"2026-12-29": {
-"Erwachsene": 129.0,
-"Jugendliche": 86.5,
-"Kinder": 45.0
 }
-},
-"aelter": {
-"2026-12-29": "2026-12-29"
 }
 },
 "titlis": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
 "2026-12-30": {
-"Erwachsene": 86.5
+"Erwachsene": 89.0
 },
 "2026-12-31": {
 "Erwachsene": 81.5
 },
 "2027-01-01": {
-"Erwachsene": 80.0
+"Erwachsene": 80.5
 },
 "2027-01-02": {
-"Erwachsene": 77.5
+"Erwachsene": 80.5
 },
 "2027-01-03": {
-"Erwachsene": 74.0
+"Erwachsene": 75.0
 },
 "2027-01-04": {
-"Erwachsene": 71.5
+"Erwachsene": 73.0
 },
 "2027-01-05": {
 "Erwachsene": 71.5
 },
-"2026-12-29": {
-"Erwachsene": 89.0
+"2027-01-06": {
+"Erwachsene": 69.5
 }
-},
-"aelter": {
-"2026-12-29": "2026-12-29"
 }
 },
 "toggenburg": {
-"am": "2026-12-29",
+"am": "2026-12-30",
 "tage": {
 "2026-12-30": {
-"Erwachsene": 72.0,
-"Jugendliche": 61.0,
-"Kinder": 36.0
+"Erwachsene": 75.0,
+"Jugendliche": 64.0,
+"Kinder": 37.5
 },
 "2026-12-31": {
-"Erwachsene": 65.5,
-"Jugendliche": 55.5,
-"Kinder": 33.0
+"Erwachsene": 68.5,
+"Jugendliche": 58.0,
+"Kinder": 34.5
 },
 "2027-01-01": {
-"Erwachsene": 65.5,
-"Jugendliche": 55.5,
-"Kinder": 33.0
+"Erwachsene": 67.5,
+"Jugendliche": 57.5,
+"Kinder": 34.0
 },
 "2027-01-02": {
 "Erwachsene": 65.5,
@@ -379,23 +370,20 @@
 "Kinder": 33.0
 },
 "2027-01-04": {
-"Erwachsene": 58.0,
-"Jugendliche": 49.5,
-"Kinder": 29.0
+"Erwachsene": 60.5,
+"Jugendliche": 51.5,
+"Kinder": 30.5
 },
 "2027-01-05": {
+"Erwachsene": 59.5,
+"Jugendliche": 50.5,
+"Kinder": 30.0
+},
+"2027-01-06": {
 "Erwachsene": 59.0,
 "Jugendliche": 50.0,
 "Kinder": 29.5
-},
-"2026-12-29": {
-"Erwachsene": 75.0,
-"Jugendliche": 64.0,
-"Kinder": 37.5
 }
-},
-"aelter": {
-"2026-12-29": "2026-12-29"
 }
 }
 },
