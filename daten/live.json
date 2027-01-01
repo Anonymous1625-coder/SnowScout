@@ -128,14 +128,14 @@
 "Kinder": 56
 },
 "2027-01-03": {
-"Erwachsene": 106,
-"Jugendliche": 90,
+"Erwachsene": 107,
+"Jugendliche": 91,
 "Kinder": 54
 },
 "2027-01-04": {
-"Erwachsene": 96,
-"Jugendliche": 82,
-"Kinder": 49
+"Erwachsene": 98,
+"Jugendliche": 84,
+"Kinder": 50
 },
 "2027-01-05": {
 "Erwachsene": 96,
@@ -192,9 +192,9 @@
 "am": "2027-01-01",
 "tage": {
 "2027-01-01": {
-"Erwachsene": 76.5,
-"Jugendliche": 69.0,
-"Kinder": 42.0
+"Erwachsene": 78.0,
+"Jugendliche": 70.0,
+"Kinder": 43.0
 },
 "2027-01-02": {
 "Erwachsene": 71.0,
@@ -202,24 +202,24 @@
 "Kinder": 39.0
 },
 "2027-01-03": {
-"Erwachsene": 67.0,
-"Jugendliche": 60.5,
-"Kinder": 37.0
+"Erwachsene": 69.0,
+"Jugendliche": 62.0,
+"Kinder": 38.0
 },
 "2027-01-04": {
+"Erwachsene": 68.0,
+"Jugendliche": 61.0,
+"Kinder": 37.5
+},
+"2027-01-05": {
 "Erwachsene": 67.0,
 "Jugendliche": 60.5,
 "Kinder": 37.0
 },
-"2027-01-05": {
-"Erwachsene": 66.0,
-"Jugendliche": 59.5,
-"Kinder": 36.5
-},
 "2027-01-06": {
-"Erwachsene": 62.0,
-"Jugendliche": 56.0,
-"Kinder": 34.0
+"Erwachsene": 63.5,
+"Jugendliche": 57.0,
+"Kinder": 35.0
 },
 "2027-01-07": {
 "Erwachsene": 60.0,
@@ -383,66 +383,60 @@
 }
 },
 "pisten": {
-"am": "2026-12-31T13:23+01:00",
+"am": "2027-01-01T11:28+01:00",
 "betrieb": true,
 "gebiete": {
 "adelboden": {
 "km": [
-138.4,
+97.0,
 214.5
 ],
 "anlagen": [
-29,
+18,
 75
 ]
 },
 "aletsch": {
-"km": [
-63.3,
-103.6
-],
-"anlagen": [
-34,
-35
-]
+"km": null,
+"anlagen": null
 },
 "andermatt": {
 "km": [
-117.9,
+82.3,
 156.7
 ],
 "anlagen": [
-31,
+23,
 33
 ]
 },
 "anzere": {
 "km": [
-19.3,
+27.4,
 56.5
 ],
 "anlagen": [
-6,
+7,
 12
 ]
 },
 "arosa": {
 "km": [
-165.7,
+166.9,
 224.9
 ],
 "anlagen": [
-40,
+41,
 43
 ]
 },
 "champery": {
 "km": [
-17.4,
+34.4,
 688.9
 ],
 "anlagen": [
-15,
+21,
 213
 ]
 },
@@ -458,21 +452,21 @@
 },
 "crans": {
 "km": [
-84.9,
+80.3,
 141.1
 ],
 "anlagen": [
-10,
+19,
 24
 ]
 },
 "davos": {
 "km": [
-76.2,
+74.3,
 102.0
 ],
 "anlagen": [
-14,
+15,
 18
 ]
 },
@@ -488,31 +482,31 @@
 },
 "engadin": {
 "km": [
-228.1,
+235.0,
 330.3
 ],
 "anlagen": [
-42,
+50,
 59
 ]
 },
 "titlis": {
 "km": [
-45.7,
+1.0,
 62.5
 ],
 "anlagen": [
-22,
+3,
 30
 ]
 },
 "flums": {
 "km": [
-61.6,
+62.5,
 65.0
 ],
 "anlagen": [
-9,
+14,
 17
 ]
 },
@@ -528,11 +522,11 @@
 },
 "gstaad": {
 "km": [
-71.1,
+45.0,
 204.0
 ],
 "anlagen": [
-13,
+14,
 44
 ]
 },
@@ -548,21 +542,21 @@
 },
 "klewenalp": {
 "km": [
-13.9,
+0.0,
 21.7
 ],
 "anlagen": [
-7,
+0,
 15
 ]
 },
 "laax": {
 "km": [
-116.7,
+130.1,
 216.0
 ],
 "anlagen": [
-16,
+23,
 26
 ]
 },
@@ -578,21 +572,21 @@
 },
 "leukerbad": {
 "km": [
-43.8,
+36.6,
 53.2
 ],
 "anlagen": [
-13,
+15,
 16
 ]
 },
 "leysin": {
 "km": [
-36.2,
+29.2,
 98.9
 ],
 "anlagen": [
-13,
+12,
 28
 ]
 },
@@ -618,17 +612,17 @@
 },
 "moleson": {
 "km": [
-0.1,
+0.0,
 30.0
 ],
 "anlagen": [
-2,
+1,
 8
 ]
 },
 "obersaxen": {
 "km": [
-76.5,
+61.5,
 116.5
 ],
 "anlagen": [
@@ -642,7 +636,7 @@
 51.7
 ],
 "anlagen": [
-12,
+5,
 12
 ]
 },
@@ -652,7 +646,7 @@
 101.0
 ],
 "anlagen": [
-18,
+20,
 23
 ]
 },
@@ -662,7 +656,7 @@
 73.5
 ],
 "anlagen": [
-10,
+12,
 12
 ]
 },
@@ -698,41 +692,41 @@
 },
 "toggenburg": {
 "km": [
-14.8,
+1.3,
 40.7
 ],
 "anlagen": [
-10,
+4,
 14
 ]
 },
 "verbier": {
 "km": [
-229.8,
+230.1,
 297.9
 ],
 "anlagen": [
-51,
+56,
 71
 ]
 },
 "villars": {
 "km": [
-41.5,
+18.5,
 107.8
 ],
 "anlagen": [
-15,
+14,
 31
 ]
 },
 "zermatt": {
 "km": [
-98.3,
+71.4,
 361.0
 ],
 "anlagen": [
-22,
+17,
 33
 ]
 }
